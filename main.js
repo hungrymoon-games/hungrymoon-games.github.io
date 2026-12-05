@@ -197,18 +197,30 @@
   };
   const setMoves = () => { movesEl.textContent = moves; };
 
+  // Animate the block between two boxes. A timer guarantees the move finishes even when the browser pauses
+  // animation frames (background tab), so input is never stuck.
   const tween = (from, to, ms, lift, then, fade) => {
     const t0 = performance.now();
+    let finished = false;
     anim = true;
+    const finish = () => {
+      if (finished) return;
+      finished = true; clearTimeout(guard);
+      render(to, fade ? 0 : 1);
+      anim = null; then && then();
+    };
     const step = (now) => {
+      if (finished) return;
       const k = Math.min((now - t0) / ms, 1);
+      if (k >= 1) return finish();
       const e = k < 0.5 ? 2 * k * k : 1 - (-2 * k + 2) ** 2 / 2;
       const b = from.map((v, i) => v + (to[i] - v) * e);
       const up = lift * Math.sin(Math.PI * k);
       b[2] += up; b[5] += up;
       render(b, fade ? 1 - k : 1);
-      if (k < 1) requestAnimationFrame(step); else { anim = null; then && then(); }
+      requestAnimationFrame(step);
     };
+    const guard = setTimeout(finish, ms + 60);
     requestAnimationFrame(step);
   };
 
