@@ -1,64 +1,199 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hungry Moon · Estúdio independente de jogos</title>
-  <meta name="description" content="Hungry Moon é um estúdio independente de jogos do Brasil. Nosso primeiro jogo é Orbit Roll, um quebra-cabeça 3D em que você rola um monólito pelo espaço.">
+  <title>Orbit Roll, da Hungry Moon · Um quebra-cabeça 3D entre as estrelas</title>
+  <meta name="description" content="Orbit Roll é um quebra-cabeça 3D da Hungry Moon: role um monólito por plataformas flutuando no espaço. 80 fases, 8 mundos, sem vidas e sem anúncios forçados. Em breve no Google Play.">
+  <meta property="og:title" content="Orbit Roll, da Hungry Moon">
+  <meta property="og:description" content="Role o monólito para casa entre as estrelas. 80 fases, 8 mundos, sem anúncios forçados.">
+  <meta property="og:image" content="https://hungrymoon-games.github.io/img/orbit-roll-ferry.jpg">
+  <meta name="theme-color" content="#08071a">
   <link rel="icon" href="../img/orbit-roll-icon.png">
   <link rel="alternate" hreflang="en" href="../">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <div class="wrap">
-    <header class="top">
-      <a class="brand" href="./">Hungry <span>Moon</span></a>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./"><i class="moon" aria-hidden="true"></i>Hungry <span class="b">Moon</span></a>
       <nav class="links" aria-label="Principal">
-        <a href="#jogos">Jogos</a>
-        <a href="privacidade.html">Privacidade</a>
-        <a href="mailto:hungrymoongames@gmail.com">Contato</a>
+        <a href="#demo-section">Jogue</a>
+        <a href="#worlds">Mundos</a>
+        <a href="#fair">Jogo justo</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#contact">Contato</a>
         <a class="lang" href="../" hreflang="en" lang="en">English</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <main>
-      <section class="hero">
-        <h1>Jogos pequenos,<br><span>órbitas grandes.</span></h1>
-        <p>A Hungry Moon é um estúdio independente de jogos do Brasil. Fazemos jogos de quebra-cabeça para pensar com calma, no seu ritmo.</p>
-      </section>
-
-      <section id="jogos">
-        <h2>Jogos</h2>
-        <article class="card">
-          <div class="game">
-            <img class="icon" src="../img/orbit-roll-icon.png" alt="Ícone do Orbit Roll: um monólito roxo brilhante com um anel em volta" width="132" height="132">
-            <div>
-              <h3>Orbit Roll</h3>
-              <p class="tag">Role o monólito para casa entre as estrelas</p>
-              <p>Um quebra-cabeça 3D. Tombe um bloco alto por plataformas flutuando no espaço, divida-o em dois, empurre asteroides, pegue carona em plataformas em órbita e deixe-o em pé no portal brilhante. Toda fase tem um caminho perfeito, e encontrá-lo é a graça.</p>
-              <ul class="badges">
-                <li>80 fases</li>
-                <li>8 mundos</li>
-                <li>Sem vidas, sem espera</li>
-                <li>Português · English</li>
-              </ul>
-              <span class="status">Em breve no Google Play</span>
-            </div>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="eyebrow">Um quebra-cabeça da Hungry Moon</p>
+          <h1>Orbit Roll</h1>
+          <p class="tagline">Role o monólito para casa entre as estrelas.</p>
+          <p class="pitch">Tombe um bloco alto por plataformas flutuando no espaço e deixe-o em pé no portal brilhante. Divida-o em dois, empurre asteroides, pegue carona em plataformas em órbita. Toda fase tem um caminho perfeito, e encontrá-lo é a graça.</p>
+          <div class="cta">
+            <a class="btn primary" href="#demo-section">▶ Jogue a demo</a>
+            <span class="btn soon">Em breve no Google Play</span>
           </div>
-          <div class="shots">
-            <img src="../img/orbit-roll-ferry.jpg" alt="Orbit Roll: o monólito ao lado de uma plataforma verde que o leva pelo espaço" width="1200" height="540" loading="lazy">
-            <img src="../img/orbit-roll-homecoming.jpg" alt="Orbit Roll: a fase final, com interruptores, pisos laranja e o portal" width="1200" height="540" loading="lazy">
+          <div class="stats">
+            <div><b>80</b><span>fases feitas à mão</span></div>
+            <div><b>8</b><span>mundos</span></div>
+            <div><b>0</b><span>anúncios forçados</span></div>
           </div>
-        </article>
-      </section>
-    </main>
-
-    <footer>
-      <div class="row">
-        <span>© 2026 Hungry Moon</span>
-        <span><a href="privacidade.html">Política de privacidade</a> · <a href="mailto:hungrymoongames@gmail.com">hungrymoongames@gmail.com</a></span>
+        </div>
+        <div class="hero-art reveal">
+          <img src="../img/orbit-roll-icon.png" alt="Ícone do Orbit Roll: um monólito roxo brilhante com um anel em volta" width="256" height="256">
+        </div>
       </div>
-    </footer>
-  </div>
+    </section>
+
+    <section class="block" id="demo-section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Jogue aqui mesmo</h2>
+          <p>Uma fase pequena feita para esta página. Role o monólito e deixe-o em pé no portal brilhante. Dá para fazer em 9 movimentos.</p>
+        </div>
+        <div class="card demo reveal">
+          <div class="demo-stage" id="demo">
+            <canvas tabindex="0" aria-label="Tabuleiro da demo do Orbit Roll. Use as setas do teclado para rolar o bloco."></canvas>
+            <div class="demo-msg" aria-live="polite"></div>
+          </div>
+          <div class="demo-side">
+            <h3>Como jogar</h3>
+            <p>Deslize o dedo no tabuleiro, use as setas do teclado ou toque nas setas abaixo. Cada movimento deita o bloco ou o coloca em pé de novo.</p>
+            <div class="counter">
+              <div><b id="demo-moves">0</b><span>movimentos</span></div>
+              <div><b>9</b><span>par</span></div>
+            </div>
+            <div class="pad" role="group" aria-label="Rolar o bloco">
+              <button type="button" data-dir="W" aria-label="Rolar para cima e para a esquerda">↖</button>
+              <button type="button" data-dir="N" aria-label="Rolar para cima e para a direita">↗</button>
+              <button type="button" data-dir="S" aria-label="Rolar para baixo e para a esquerda">↙</button>
+              <button type="button" data-dir="E" aria-label="Rolar para baixo e para a direita">↘</button>
+            </div>
+            <div class="row"><button type="button" class="btn ghost" id="demo-reset">↺ Recomeçar</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="how">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Fácil de aprender. Difícil de dominar.</h2>
+          <p>Um movimento simples, e ideias novas em cada mundo.</p>
+        </div>
+        <div class="steps">
+          <article class="card step reveal"><div class="num">1</div><h3>Role</h3><p>Deslize para tombar o monólito. Deitado ele ocupa dois pisos, em pé só um, então cada movimento muda o formato do problema.</p></article>
+          <article class="card step reveal"><div class="num">2</div><h3>Fique em pé</h3><p>Chegue em pé no portal brilhante para terminar a fase. Use o mínimo de movimentos para ganhar as três estrelas, e uma coroa por uma partida perfeita.</p></article>
+          <article class="card step reveal"><div class="num">3</div><h3>Pense antes</h3><p>Interruptores criam pontes, o bloco se divide em dois cubos, asteroides podem ser empurrados e plataformas giram enquanto você joga. Planeje antes de rolar.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="worlds">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Oito mundos, um caminho para casa</h2>
+          <p>Cada mundo traz uma novidade, e cada um termina com o seu desafio mais difícil.</p>
+        </div>
+        <div class="worlds">
+          <article class="world reveal" style="background-image:url(../img/worlds/world-1.jpg)"><span class="n">Mundo 1</span><h3>Nebula</h3><p>Aprenda a rolar. Pisos laranja não aguentam o bloco em pé.</p></article>
+          <article class="world reveal" style="background-image:url(../img/worlds/world-2.jpg)"><span class="n">Mundo 2</span><h3>Tide Station</h3><p>Interruptores, pontes e checkpoints.</p></article>
+          <article class="world reveal" style="background-image:url(../img/worlds/world-3.jpg)"><span class="n">Mundo 3</span><h3>Red Giant</h3><p>Divida o monólito em dois cubos e jogue em equipe.</p></article>
+          <article class="world reveal" style="background-image:url(../img/worlds/world-4.jpg)"><span class="n">Mundo 4</span><h3>Aurora</h3><p>Dois cubos presos por uma corda.</p></article>
+          <article class="world reveal" style="background-image:url(../img/worlds/world-5.jpg)"><span class="n">Mundo 5</span><h3>Event Horizon</h3><p>Cubos ligados que se seguem, ou se espelham.</p></article>
+          <article class="world reveal" style="background-image:url(../img/worlds/world-6.jpg)"><span class="n">Mundo 6</span><h3>Far Ruins</h3><p>Arcos de luz, fendas estreitas e pisos que desmoronam.</p></article>
+          <article class="world reveal" style="background-image:url(../img/worlds/world-7.jpg)"><span class="n">Mundo 7</span><h3>Asteroid Drift</h3><p>Empurre rochas, tape crateras e fuja dos buracos negros.</p></article>
+          <article class="world reveal" style="background-image:url(../img/worlds/world-8.jpg)"><span class="n">Mundo 8</span><h3>Homeward</h3><p>Plataformas em órbita, meteoros e a última viagem para casa.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="fair">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Nada de anúncios chatos. Nunca.</h2>
+          <p>Fazemos o tipo de jogo que gostamos de jogar: tranquilo, justo e do seu jeito.</p>
+        </div>
+        <div class="fair">
+          <article class="card item reveal"><div class="ico" aria-hidden="true">🙅</div><div><h3>Sem anúncios forçados</h3><p>Nada de anúncios entre as fases, nem banners. Um anúncio só aparece se você tocar para assistir, por exemplo para ganhar uma dica grátis.</p></div></article>
+          <article class="card item reveal"><div class="ico" aria-hidden="true">♾️</div><div><h3>Sem vidas, sem energia</h3><p>Jogue o quanto quiser. Não tem cronômetro nem nada para esperar.</p></div></article>
+          <article class="card item reveal"><div class="ico" aria-hidden="true">↩️</div><div><h3>Desfazer à vontade</h3><p>Teste ideias sem medo. Uma queda só volta um movimento, sem acabar com a fase.</p></div></article>
+          <article class="card item reveal"><div class="ico" aria-hidden="true">🔓</div><div><h3>Todas as fases grátis</h3><p>As 80 fases podem ser jogadas sem pagar nada.</p></div></article>
+          <article class="card item reveal"><div class="ico" aria-hidden="true">👻</div><div><h3>Dicas só se você quiser</h3><p>Travou? Um cubo fantasma pode mostrar os próximos movimentos. Ou continue pensando: você decide.</p></div></article>
+          <article class="card item reveal"><div class="ico" aria-hidden="true">✈️</div><div><h3>Funciona offline</h3><p>Não precisa de internet para jogar. Leve no ônibus, no avião, em qualquer lugar.</p></div></article>
+        </div>
+        <p class="card fair-note reveal">Quer apoiar a gente? O <b>Pacote apoiador</b>, opcional e pago uma única vez, dá todas as recompensas de anúncios sem precisar assistir, e ainda um monólito dourado. Legal de ter, nunca necessário.</p>
+      </div>
+    </section>
+
+    <section class="block" id="gallery">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Imagens do jogo</h2>
+          <p>Toque em uma imagem para ver maior.</p>
+        </div>
+        <div class="gallery">
+          <button type="button" class="reveal" data-zoom><img src="../img/orbit-roll-ferry.jpg" alt="Orbit Roll: o monólito ao lado de uma plataforma verde que o leva pelo espaço" width="1200" height="540" loading="lazy"></button>
+          <button type="button" class="reveal" data-zoom><img src="../img/orbit-roll-homecoming.jpg" alt="Orbit Roll: a fase final, com interruptores, pisos laranja e o portal" width="1200" height="540" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="faq">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Dúvidas</h2>
+        </div>
+        <div class="faq">
+          <details class="card reveal"><summary>O Orbit Roll é grátis?</summary><p>Sim. O jogo e as 80 fases são grátis. Você pode comprar poeira estelar ou o Pacote apoiador se quiser, mas nunca precisa.</p></details>
+          <details class="card reveal"><summary>Tem anúncios?</summary><p>Só os que você escolher assistir, por exemplo para ganhar uma dica grátis ou um pouco de poeira estelar. Nada interrompe o seu jogo.</p></details>
+          <details class="card reveal"><summary>Precisa de internet?</summary><p>Não, dá para jogar offline. A internet só é necessária para assistir a um anúncio opcional ou fazer uma compra.</p></details>
+          <details class="card reveal"><summary>Quais idiomas o jogo tem?</summary><p>Português do Brasil e inglês.</p></details>
+          <details class="card reveal"><summary>Quando e onde posso baixar?</summary><p>O Orbit Roll chega em breve ao Google Play, para celulares Android. Esta página vai ter o link assim que ele sair.</p></details>
+          <details class="card reveal"><summary>Preciso criar uma conta?</summary><p>Não. É só escolher um nome de jogador (ou deixar o jogo escolher um divertido) e jogar. O seu progresso fica salvo no celular.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="contact">
+      <div class="wrap studio">
+        <div class="card about reveal">
+          <p class="eyebrow">O estúdio</p>
+          <h2>Hungry Moon</h2>
+          <p>Somos um estúdio independente de jogos do Brasil. Fazemos quebra-cabeças caprichados que respeitam o seu tempo: sem truques, sem pressão, só bons desafios.</p>
+          <p>O Orbit Roll é o nosso primeiro jogo, e vem mais por aí.</p>
+        </div>
+        <div class="card contact reveal">
+          <h3>Fale com a gente</h3>
+          <p>Dúvidas, ideias, bugs, ou só quer dar um oi? Escreva para nós.</p>
+          <div class="email"><span>hungrymoongames@gmail.com</span><button type="button" data-copy="hungrymoongames@gmail.com">Copiar</button></div>
+          <div class="row">
+            <a class="btn primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hungrymoongames@gmail.com&amp;su=Orbit%20Roll" target="_blank" rel="noopener">Escrever pelo Gmail</a>
+            <a class="btn ghost" href="mailto:hungrymoongames@gmail.com?subject=Orbit%20Roll">Abrir app de e-mail</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Hungry Moon</span>
+      <span><a href="privacidade.html">Política de privacidade</a> · <a href="../">English</a></span>
+    </div>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Imagem"><img alt=""></div>
+  <script src="../main.js"></script>
 </body>
 </html>
